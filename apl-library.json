@@ -1,0 +1,18 @@
+{
+  "name": "testcontainers",
+  "version": "1.0.0",
+  "title": "مكتبة testcontainers للغة APL",
+  "description": "حاويات للاختبارات. كلمات عربية للغة APL تلف حزمة testcontainers.",
+  "entry": "testcontainers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "testcontainers"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "testcontainers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-testcontainers"
+}
