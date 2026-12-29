@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة testcontainers للغة APL
 
 حاويات للاختبارات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `testcontainers`.
